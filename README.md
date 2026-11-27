@@ -1,8 +1,6 @@
-# TransCR-LS
+# Semiparametric Transfer Learning for Competing Risks under Label Shift
 
-**Semiparametric Transfer Learning for Competing Risks under Label Shift**
 
-![Language](https://img.shields.io/badge/Language-R-276DC3?logo=r&logoColor=white)
 
 This repository provides the R implementation of the proposed semiparametric transformation model for competing risks data under label shift.
 
